@@ -71,12 +71,12 @@ runs:
         # The release this action runs and the SHA-256 of each archive, from
         # that release's SHA256SUMS. Written by packaging/action.sh in
         # meSingh/polinrider-scanner after each release. Not edited by hand.
-        POLINRIDER_VERSION: "3.3.3"
-        POLINRIDER_INDICATORS_REVIEWED: "2026-11-30"
-        POLINRIDER_SHA256_LINUX_X86_64: "0b794c9b4fb44473494b4fc92b719ac9a719d9b92c553f9065dbe91680d3f42a"
-        POLINRIDER_SHA256_LINUX_ARM64: "f1dd315c6f3117d8794bdbe0c28ab78167fc45ee6e629998cf7b77946a29cf33"
-        POLINRIDER_SHA256_MACOS_ARM64: "8dce089f8c824c5985fc3b445e71db0ffc352ad929ed2176803c269eb810a23b"
-        POLINRIDER_SHA256_MACOS_X86_64: "3807fbf0793bc42a0e4e708569abbf94916db0c17e96aeabefbcbe304884ab4d"
+        POLINRIDER_VERSION: "4.0.0"
+        POLINRIDER_INDICATORS_REVIEWED: "2026-12-06"
+        POLINRIDER_SHA256_LINUX_X86_64: "a097494c989f4a58623c9803b9d028d6a22800850882e1048b87ef8b4d95902d"
+        POLINRIDER_SHA256_LINUX_ARM64: "c360d6752395e6091d0eb1c31cee4adc8dc2265f1bde3eabc86a0c4ed6acc120"
+        POLINRIDER_SHA256_MACOS_ARM64: "893c2b9229e830f728a53e42cf4e0b01847419276c5eb0bc50092e1f65ce91f4"
+        POLINRIDER_SHA256_MACOS_X86_64: "d7dd157b32d9696828463f6bebaaa1c667dbfa695f9a4ec4df8e412c73327ff2"
         POLINRIDER_RELEASES: https://github.com/meSingh/polinrider-scanner/releases/download
       run: bash "$GITHUB_ACTION_PATH/scripts/install.sh"
 
