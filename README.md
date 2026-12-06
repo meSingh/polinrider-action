@@ -225,7 +225,7 @@ shell port of the checks; this action runs the binary itself.
 
 | Runner | |
 |---|---|
-| `ubuntu-latest`, `ubuntu-24.04`, and their arm64 runners | Supported. The Linux binaries need glibc 2.39 or later, so `ubuntu-22.04` cannot start them and the step says so |
+| `ubuntu-latest`, `ubuntu-24.04`, `ubuntu-22.04` and their arm64 runners | Supported. The Linux binaries are static, so any Linux runner can start them |
 | `macos-latest` and the other macOS runners | The macOS archives, the same scripts. Supported, with less mileage than Linux so far |
 | Windows | Not yet. The step fails and says so |
 

@@ -137,7 +137,7 @@ say_no_pin()       { printf 'action.yml has no SHA-256 for %s, so nothing was do
 say_download()     { printf 'Could not download %s.' "$1"; }
 say_mismatch()     { printf '%s does not match the SHA-256 this action pins, so it was not run. Expected %s, got %s.' "$1" "$2" "$3"; }
 say_bad_archive()  { printf '%s does not hold polinrider and its indicators. It was not run.' "$1"; }
-say_no_start()     { printf 'polinrider %s did not start on this runner: %s. On Linux it needs glibc 2.39 or later, as on ubuntu-24.04.' "$1" "$2"; }
+say_no_start()     { printf 'polinrider %s did not start on this runner: %s.' "$1" "$2"; }
 say_wrong_ver()    { printf 'The archive for %s reports version "%s". It was not run.' "$1" "$2"; }
 say_verified()     { printf 'polinrider %s for %s, SHA-256 %s, matches the pin.' "$1" "$2" "$3"; }
 say_no_result()    { printf 'polinrider stopped with exit code %s and no result. Nothing in this run counts as clean.' "$1"; }

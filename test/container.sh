@@ -8,8 +8,8 @@
 #     --pattern 'polinrider-vX.Y.Z-linux-*.tar.gz' --dir DIST/vX.Y.Z
 # (gh release download is not counted as a download; a browser or curl is).
 #
-# The container is Ubuntu 24.04, the glibc the Linux binaries need, with no
-# network, no capabilities, a non-root user and this repository read-only.
+# The container is Ubuntu 24.04, with no network, no capabilities, a non-root
+# user and this repository read-only.
 # The binary and fix mode run only in there.
 
 set -euo pipefail
