@@ -37,11 +37,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: meSingh/polinrider-action@7bec41bde77d8299e3c3960de4ad518570fa9922 # v1.1.3
+      - uses: meSingh/polinrider-action@98417c240b6c2fda83ffc30a17ce725b9da6f1e7 # v1.1.4
 ```
 
 Use the full commit SHA of the release you want, not a tag: the one above is
-v1.1.3. The [releases page](https://github.com/meSingh/polinrider-action/releases)
+v1.1.4. The [releases page](https://github.com/meSingh/polinrider-action/releases)
 lists each one's SHA. Tags of this action never move, but a SHA is what GitHub
 itself guarantees cannot.
 
@@ -133,7 +133,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: meSingh/polinrider-action@7bec41bde77d8299e3c3960de4ad518570fa9922 # v1.1.3
+      - uses: meSingh/polinrider-action@98417c240b6c2fda83ffc30a17ce725b9da6f1e7 # v1.1.4
         with:
           mode: fix
 ```
@@ -185,7 +185,7 @@ Things to know:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: meSingh/polinrider-action@7bec41bde77d8299e3c3960de4ad518570fa9922 # v1.1.3
+      - uses: meSingh/polinrider-action@98417c240b6c2fda83ffc30a17ce725b9da6f1e7 # v1.1.4
         with:
           comment: true
           sarif-file: polinrider.sarif
